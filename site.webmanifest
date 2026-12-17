@@ -1,0 +1,14 @@
+{
+  "name": "Gongran Marmoraria",
+  "short_name": "Gongran",
+  "description": "Marmoraria em São Sebastião/DF. A força da pedra. A precisão do acabamento.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E1C1A",
+  "theme_color": "#1E1C1A",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
